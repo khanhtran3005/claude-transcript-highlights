@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Extracts decisions, action items, and open questions from meeting/call transcripts into a traceable markdown summary.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "claude-transcript-highlights",
       "source": "./",
       "description": "Extracts decisions, action items, and open questions from meeting/call transcripts, each traceable to its source timestamp and quote.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Khanh Tran"
       },
